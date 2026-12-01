@@ -1,0 +1,6 @@
+title: "How to Master Swift and iOS Development: The Complete 2027 Roadmap"
+description: "How to master Swift and iOS development in 2027: a free staged roadmap from Swift basics to SwiftUI, SwiftData, Swift 6 concurrency, testing, architecture and App Store publishing, with projects, comparisons and verified resources."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
